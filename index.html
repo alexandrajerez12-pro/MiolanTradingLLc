@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miolan Trading LLC - Distribuidora de Belleza Latina</title>
+    <meta name="description" content="Distribuidora de productos de salón de belleza y barbería especializados en productos latinos en PA, NY, OH.">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">Miolan Trading <span class="highlight">LLC</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>La Esencia de la Belleza Latina en tus Manos</h1>
+            <p>Productos exclusivos de República Dominicana y Centroamérica para profesionales exigentes.</p>
+            <a href="#catalogo" class="btn btn-primary">Ver Catálogo</a>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section id="nosotros" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-card">
+                    <i class="fas fa-globe-americas icon"></i>
+                    <h3>Nuestra Misión</h3>
+                    <p>Proveer productos de la más alta calidad provenientes de República Dominicana y Centroamérica a los profesionales de la belleza en NY, PA, OH y más, conectando nuestras raíces con el mercado estadounidense.</p>
+                </div>
+                <div class="about-card">
+                    <i class="fas fa-handshake icon"></i>
+                    <h3>Nuestra Visión</h3>
+                    <p>Ser el distribuidor líder y aliado estratégico de salones y barberías en el noreste de EE.UU., reconocidos por nuestra excelencia en el servicio y autenticidad de nuestros productos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Catalog -->
+    <section id="catalogo" class="catalog">
+        <div class="container">
+            <div class="section-header">
+                <h2>Catálogo de Productos</h2>
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Buscar productos...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+            
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be injected via JS or hardcoded here for SEO initially -->
+                <div class="product-card" data-name="Shampoo Dominicano">
+                    <div class="product-image">
+                        <i class="fas fa-pump-soap placeholder-icon"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Shampoo Hidratante</h3>
+                        <p>Fórmula dominicana rica en nutrientes natural.</p>
+                        <span class="price">$15.00</span>
+                        <a href="#" class="btn btn-whatsapp" onclick="orderProduct('Shampoo Hidratante')">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Tratamiento Capilar">
+                    <div class="product-image">
+                        <i class="fas fa-spray-can placeholder-icon"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Tratamiento Profundo</h3>
+                        <p>Restauración intensiva para cabello procesado.</p>
+                        <span class="price">$22.00</span>
+                        <a href="#" class="btn btn-whatsapp" onclick="orderProduct('Tratamiento Profundo')">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Gel Barbería">
+                    <div class="product-image">
+                        <i class="fas fa-cut placeholder-icon"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Gel Fijador Fuerte</h3>
+                        <p>Ideal para cortes modernos y estilos duraderos.</p>
+                        <span class="price">$10.00</span>
+                        <a href="#" class="btn btn-whatsapp" onclick="orderProduct('Gel Fijador Fuerte')">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Cera Modeladora">
+                    <div class="product-image">
+                        <i class="fas fa-user-check placeholder-icon"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cera Mate</h3>
+                        <p>Acabado natural sin residuos grasos.</p>
+                        <span class="price">$12.50</span>
+                        <a href="#" class="btn btn-whatsapp" onclick="orderProduct('Cera Mate')">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Keratina Alisadora">
+                    <div class="product-image">
+                        <i class="fas fa-wine-bottle placeholder-icon"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Keratina Alisadora</h3>
+                        <p>Alisado perfecto con brillo espejo.</p>
+                        <span class="price">$45.00</span>
+                        <a href="#" class="btn btn-whatsapp" onclick="orderProduct('Keratina Alisadora')">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Kit Barba">
+                    <div class="product-image">
+                        <i class="fas fa-box-open placeholder-icon"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Kit Cuidado Barba</h3>
+                        <p>Aceite, bálsamo y peine de madera.</p>
+                        <span class="price">$30.00</span>
+                        <a href="#" class="btn btn-whatsapp" onclick="orderProduct('Kit Cuidado Barba')">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map & Contact -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2>Contáctanos</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>Coraopolis, PA (Servicio en PA, NY, OH)</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p><a href="tel:14123048096">1 (412) 304-8096</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:miolantrading@gmail.com">miolantrading@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="map-placeholder">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12140.53697926955!2d-80.17646580929767!3d40.51756577935293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88345e62b1b3b3b3%3A0x1b3b3b3b3b3b3b3b!2sCoraopolis%2C%20PA!5e0!3m2!1sen!2sus!4v1629823456789!5m2!1sen!2sus" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Mensaje enviado (simulación).');">
+                    <input type="text" placeholder="Tu Nombre" required>
+                    <input type="email" placeholder="Tu Email" required>
+                    <textarea placeholder="Mensaje o Pedido" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>Miolan Trading LLC</h3>
+                <p>Tu socio de confianza en productos de belleza latina.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Miolan Trading LLC. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/14123048096" class="floating-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
